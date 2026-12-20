@@ -73,13 +73,17 @@ BioChain/
 ##  Ekran Görüntüleri
 
 
-<!--
-![Ana Ekran](screenshots/ana_ekran.png)
-![Yeni Kapsül Ekleme](screenshots/kapsul_ekle.png)
-![Acil Rota Alarmı](screenshots/acil_rota.png)
-![Karantina Durumu](screenshots/karantina.png)
--->
+### Ana Kontrol Paneli (Normal Seyir)
+![Ana Kontrol Paneli](screenshots/01-ana-ekran.png)
 
+### Yeni Kapsül Kaydı ve Form Kontrolü
+![Yeni Kapsül Formu](screenshots/02-yeni-kapsul.png)
+
+### Acil Rota Alarmı (%25 Altı)
+![Acil Rota Alarmı](screenshots/03-acil-rota.png)
+
+### Karantina Durumu (Kritik İhlal)
+![Karantina Durumu](screenshots/04-karantina.png)
 ---
 
 ##  Proje Ekibi
